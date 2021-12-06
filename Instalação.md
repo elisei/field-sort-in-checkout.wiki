@@ -8,7 +8,7 @@ Antes de prosseguir com sua instalação recomendamos a verificação da [compat
 <p>
 
 ``` sh
-composer require o2ti/input-masking:100.1.*
+composer require o2ti/field-sort-in-checkout:100.1.*
 ```
 
 </p>
@@ -18,7 +18,7 @@ composer require o2ti/input-masking:100.1.*
 <p>
 
 ``` sh
-composer require o2ti/input-masking:100.0.*
+composer require o2ti/field-sort-in-checkout:100.0.*
 ```
 
 </p>
@@ -41,7 +41,7 @@ Faça o download do módulo
 <summary>Download para versões Magento 2.4.x</summary>
 <p>
 
-[Clicando aqui](https://github.com/elisei/input-masking/archive/refs/heads/Magento@2.4.zip)
+[Clicando aqui](https://github.com/elisei/field-sort-in-checkout/archive/refs/heads/Magento@2.4.zip)
 
 </p>
 </details>
@@ -49,7 +49,7 @@ Faça o download do módulo
 <summary>Download para versões Magento 2.3.x</summary>
 <p>
 
-[Clicando aqui](https://github.com/elisei/input-masking/archive/refs/heads/Magento@2.3.zip)
+[Clicando aqui](https://github.com/elisei/field-sort-in-checkout/archive/refs/heads/Magento@2.3.zip)
 
 
 </p>
@@ -59,11 +59,11 @@ Em seu projeto:
 - Acesse a pasta app
 - Dentro dessa pasta crie ou acesse caso já tenha, a pasta code
 - Dentro da pasta crie ou acesse a pasta O2TI
-- Dentro da pasta O2TI crie a pasta InputMasking
+- Dentro da pasta O2TI crie a pasta FieldSortInCheckout
 - Descompacte o conteúdo do zip recebido dentro dessa pasta
 
 O caminho completo do módulo deverá ser:
-app/code/O2TI/InputMasking
+app/code/O2TI/FieldSortInCheckout
 
 <details>
 <summary>Veja no vídeo exemplo desse passo a passo</summary>
